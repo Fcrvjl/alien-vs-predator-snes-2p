@@ -22,9 +22,9 @@ The project aims to preserve the original gameplay, visual style and overall exp
 
 ## Planned Features
 
-- [ ] Enable a second playable character.
-- [ ] Allow two players to play simultaneously.
-- [ ] Add a second Predator with a different color palette.
+- [x] Enable a second playable character.
+- [x] Allow two players to play simultaneously.
+- [x] Add a second Predator with a different color palette.
 - [ ] Test player interactions and collision detection.
 - [ ] Test enemy behavior with two active players.
 - [ ] Create a distributable IPS/BPS patch.
