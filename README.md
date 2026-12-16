@@ -35,7 +35,8 @@ This repository will document the research, development process, technical findi
 
 ## Screenshots
 
-Coming soon.
+<img width="1136" height="855" alt="image" src="https://github.com/user-attachments/assets/1e6649f3-ae6b-4563-8a81-ef1ae703eb4f" />
+<img width="1155" height="857" alt="image" src="https://github.com/user-attachments/assets/c66dcc4c-7b11-48d3-9e8f-ae4e01455497" />
 
 ## Disclaimer
 
