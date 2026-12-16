@@ -18,7 +18,7 @@ The project aims to preserve the original gameplay, visual style and overall exp
 - **Version:** USA
 - **Developer:** Fcrvjl
 - **Project Type:** ROM Hack
-- **Status:** In Development
+- **Status:** v1.0 released (in development)
 
 ## Planned Features
 
@@ -26,8 +26,41 @@ The project aims to preserve the original gameplay, visual style and overall exp
 - [x] Allow two players to play simultaneously.
 - [x] Add a second Predator with a different color palette.
 - [ ] Test player interactions and collision detection.
-- [ ] Test enemy behavior with two active players.
-- [ ] Create a distributable IPS/BPS patch.
+- [x] Test enemy behavior with two active players.
+- [x] Create a distributable IPS/BPS patch.
+
+## How to Play
+
+1. Get your own copy of *Alien vs Predator (USA)* for SNES. The patch expects this exact ROM:
+   - Size: 1,048,576 bytes (1 MB), no copier header
+   - CRC32: `1803CF20`
+   - SHA-1: `309f5d60f15c2af06ed30ef95112a8a287132ad5`
+2. Download `AvP-Coop-v1.ips` from [Releases](../../releases) (it's also in the [`patch`](patch) folder).
+3. Apply it with [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or Floating IPS.
+4. The patched ROM is 2 MB (CRC32 `09D9E2A5`). Load it in your emulator and set up a second controller.
+
+## Controls
+
+- Player 1 starts the game as usual.
+- Once in a level, Player 2 presses **Start** to join.
+- Player 2 presses **Select** to leave.
+
+## How It Works
+
+- Player 2 is a light-blue Predator with the same moves as Player 1.
+- Player 2 has its own health bar, marked "2". Lives are shared: when they run out, the game ends for both.
+- Enemies split their attention between both players, and bosses switch targets every few seconds.
+- The camera waits if one player falls behind. If Player 2 ends up off screen, it reappears next to Player 1.
+- Start a new game: savestates from the original ROM don't work with the patched one.
+
+## Known Issues
+
+- Tested only on emulator (snes9x), not on real hardware.
+- Levels 3, 4, 6, 7, 8, 10, the final boss and the ending haven't been fully played through yet.
+- Player 2's health bar is hidden in levels 6-8.
+- Player 2's charge meter isn't shown (the special attack still works).
+
+Found a bug? Open an issue with the level and what you were doing, ideally with a savestate.
 
 ## Development
 
