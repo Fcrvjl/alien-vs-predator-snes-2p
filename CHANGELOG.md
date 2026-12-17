@@ -30,6 +30,8 @@ Fixes for everything reported in the v1.0 playtest.
 
 A big hello and a hug to my grandma, who helped playtest Player 2 for this version. ¡Un saludo y un abrazo para mi abuela! ❤️
 
+<img width="1100" height="831" alt="image" src="https://github.com/user-attachments/assets/8e69108b-48fb-4bb8-9d4f-1655448a9f07" />
+
 ## v1.0 (2026-12-15)
 
 - First release: a second Predator (light blue) with the same moves as Player 1, its own health bar, shared lives.
