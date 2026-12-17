@@ -18,7 +18,7 @@ The project aims to preserve the original gameplay, visual style and overall exp
 - **Version:** USA
 - **Developer:** Fcrvjl
 - **Project Type:** ROM Hack
-- **Status:** v2.0 released (in development)
+- **Status:** v2.0 released, v3.0 pre-release (in development)
 
 ## Planned Features
 
@@ -39,6 +39,8 @@ The project aims to preserve the original gameplay, visual style and overall exp
 3. Apply it with [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or Floating IPS.
 4. The patched ROM is 2 MB (CRC32 `EC859D79`). Load it in your emulator and set up a second controller.
 
+Want to try the new features? `AvP-Coop-v3.0.zip` (pre-release) works the same way and produces a 2 MB ROM with CRC32 `E757000A`. It has known bugs, listed in the [changelog](CHANGELOG.md).
+
 ## Controls
 
 - Player 1 starts the game as usual.
@@ -55,11 +57,13 @@ The project aims to preserve the original gameplay, visual style and overall exp
 - The cloak power-up only affects the player who picks it up.
 - Enemies split their attention between both players, and bosses switch targets every few seconds.
 - The camera waits if one player falls behind. If Player 2 ends up off screen, it reappears next to Player 1.
+- **v3.0 pre-release:** a joining player drops from the sky with an entry animation, and the HUD shows the uses left of discs (`D`), spears (`S`) and cloak seconds (`C`).
 - Start a new game: savestates from the original ROM don't work with the patched one.
 
 ## Known Issues
 
-- Tested only on emulator (snes9x), not on real hardware.
+- Tested only on emulators (snes9x, and bsnes for v3.0), not on real hardware.
+- v3.0 pre-release has its own list of known bugs (corrupted sprites when Player 2 appears, cloak glitch when joining, freezes in the sewer level, grab bug). See the [changelog](CHANGELOG.md).
 - Levels 3, 4, 6, 7, 8, 10, the final boss and the ending haven't been fully played through yet.
 - Player 2's health bar is hidden by the background in some levels (6-8).
 - Player 2's charge meter isn't shown (the special attack still works).
@@ -69,6 +73,10 @@ Found a bug? Open an issue with the level and what you were doing, ideally with 
 ## Changelog
 
 See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
+
+**v3.0 (pre-release):** "COOP EDITION" subtitle, entry animation for the joining player, item use counter on the HUD.
+
+![Player 2 drops from the sky and roars](media/v3-entry.gif)
 
 **v2.0:** health refill for both players between levels, individual lives, cloak fixed for Player 2, Player 2 controls fixed in the level 4 chest-burster waves, Player 2 now rides the level 5 elevator.
 

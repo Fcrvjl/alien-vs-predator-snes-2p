@@ -1,5 +1,35 @@
 # Changelog
 
+## v3.0 – pre-release (2026-12-17)
+
+> ⚠️ **Pre-release.** This version adds new features but has known bugs that can affect gameplay (see below). If you want the most stable experience, keep playing **v2.0**.
+
+### Added
+
+- **"COOP EDITION" subtitle** on the title screen.
+- **Entry animation when a player joins the fight.** When Player 2 presses **Start** (or Player 1 rejoins after running out of lives), the new Predator drops from the sky, lands crouching while the ground shakes, stands up, raises its arm and lets out a roar. Controls are enabled once the animation ends. It doesn't cost health, lives or items, and the player can't be hit while it plays.
+
+  ![Player 2 drops from the sky and roars](media/v3-entry.gif)
+
+- **Item use counter on the HUD.** Shows how many uses are left of each pickup:
+  - `D` = discs, `S` = spears, `C` = cloak seconds left (counts down while the cloak is active).
+  - Player 1's counter is next to the Lives display; Player 2's is under its health bar (hidden in levels 6-8, like the bar itself).
+
+### Known bugs
+
+1. When entering a level, for a few frames corrupted sprites in Player 2's colors appear near Player 1 when Player 2 shows up.
+2. Also on entering any level, Player 2 first appears as corrupted sprites for a moment and then fixes itself.
+3. If Player 1 picks up the cloak and then the other player joins, the new player appears reddish and semi-transparent. When the power-up ends that player is still playable but disappears from the screen. The only fix is pressing **Select** and then **Start** again. This is the same glitch that was fixed in v2.0, now triggered by joining.
+4. **Sewer level:** if Player 2 joins while Player 1 is walking and the camera is scrolling, the camera freezes and the game can't continue.
+5. **Sewer level:** if Player 2 stays on the left side of the screen while Player 1 moves forward, the cutscene where the player walks into the spotlight doesn't load and the game freezes (no input works).
+6. **Grab:** sometimes after grabbing an alien it gets released, and the Predator keeps grabbing the air until the normal grab time runs out.
+
+### Patch
+
+- `AvP-Coop-v3.ips` (inside `AvP-Coop-v3.0.zip`), applied to the original USA ROM (CRC32 `1803CF20`).
+- Patched ROM: 2 MB, CRC32 `E757000A`.
+- Tested on emulators (snes9x and bsnes), not on real hardware yet.
+
 ## v2.0 (2026-12-16)
 
 Fixes for everything reported in the v1.0 playtest.
