@@ -1,5 +1,23 @@
 # Changelog
 
+## v3.1 (2026-12-17)
+
+Fixes for all the bugs found in the v3.0 pre-release playtest, tested in every level.
+
+### Fixed
+
+- **Corrupted sprites when Player 2 appears.** Player 2 no longer shows up as garbled sprites in its colors, neither near Player 1 when joining nor for a moment at the start of each level.
+- **Joining while Player 1 is cloaked.** The joining player no longer appears reddish and semi-transparent, and no longer disappears when Player 1's cloak runs out.
+- **Sewer level freezes.** The camera no longer locks up when Player 2 joins while Player 1 is walking, and the spotlight cutscene now plays even if the other player stays on the left side of the screen.
+- **Grab.** If the other player hits an alien you are holding, the alien now stays in your grab instead of slipping out and leaving you grabbing the air.
+- **Cloak used by Player 2.** In level 4 the alien warriors no longer turn purple with black spots, and in level 9 the background no longer glitches. The cloak shimmer now uses its own colors, so it doesn't touch the enemies' or the stage's.
+
+### Patch
+
+- `AvP-Coop-v3.1.ips` (inside `AvP-Coop-v3.1.zip`), applied to the original USA ROM (CRC32 `1803CF20`).
+- Patched ROM: 2 MB, CRC32 `41A1EF14`.
+- Tested on emulators (snes9x and bsnes).
+
 ## v3.0 – pre-release (2026-12-17)
 
 > ⚠️ **Pre-release.** This version adds new features but has known bugs that can affect gameplay (see below). If you want the most stable experience, keep playing **v2.0**.
