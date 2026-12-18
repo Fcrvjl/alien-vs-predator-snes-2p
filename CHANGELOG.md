@@ -10,7 +10,7 @@
 
 - **New attack pattern for the level 8 boss.** When it drops below half health, the giant alien leaves the screen and comes back charging horizontally at high speed, knocking down any Predator in its way. When it drops below a quarter, the charge grabs and squeezes the first Predator it catches. Each charge happens right when the boss crosses that health mark and then once every three dashes; its other attacks stay the same.
 
-  ![The level 8 boss charges back onto the screen and grabs a Predator](media/v3.2-boss-charge.gif)
+  ![The level 8 boss charges back onto the screen and knocks down both Predators](media/v3.2-boss-charge.gif)
 
 - **Back to the title screen from the pause menu.** With the game paused, press **Select** to quit to the title screen.
 - **New pages in the ending credits** for the Coop Edition staff and thanks.
