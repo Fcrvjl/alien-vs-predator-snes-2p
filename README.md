@@ -67,9 +67,6 @@ The project aims to preserve the original gameplay, visual style and overall exp
 - Both players start every level with full health.
 - The cloak power-up only affects the player who picks it up.
 - Enemies split their attention between both players, and bosses switch targets every few seconds.
-- If the level 8 boss grabs one Predator, the other can free it with the shoulder cannon (**X**). Below half health the boss sometimes charges across the screen.
-
-![One Predator frees the other from the level 8 boss with the shoulder cannon](media/v3.2-boss-rescue.gif)
 - The camera waits if one player falls behind. If Player 2 ends up off screen, it reappears next to Player 1.
 - The HUD shows each player's uses left of discs (`D`), spears (`S`) and cloak seconds (`C`).
 - Start a new game: savestates from the original ROM don't work with the patched one.
