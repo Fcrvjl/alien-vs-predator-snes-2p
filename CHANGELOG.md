@@ -1,5 +1,34 @@
 # Changelog
 
+## v3.2 (2026-12-18)
+
+### Added
+
+- **Exit animation when a player leaves.** When the secondary player presses **Select**, the Predator raises its wrist computer and beeps three times, then either raises its arm (like in the entry animation) or kneels down as if picking up an item, chosen at random. It then cloaks, flickers and vanishes. The leaving player can't be hit during the animation, the camera doesn't wait for it and the other player keeps playing. Joining again with **Start** plays the usual entry animation.
+
+  ![Both exit animations](media/v3.2-exit.gif)
+
+- **New attack pattern for the level 8 boss.** When it drops below half health, the giant alien leaves the screen and comes back charging horizontally at high speed, knocking down any Predator in its way. When it drops below a quarter, the charge grabs and squeezes the first Predator it catches. Each charge happens right when the boss crosses that health mark and then once every three dashes; its other attacks stay the same.
+
+  ![The level 8 boss charges back onto the screen and grabs a Predator](media/v3.2-boss-charge.gif)
+
+- **Back to the title screen from the pause menu.** With the game paused, press **Select** to quit to the title screen.
+- **New pages in the ending credits** for the Coop Edition staff and thanks.
+
+### Fixed
+
+- **Level 8 boss grab.** The grab no longer freezes both players. Only the grabbed Predator is held, and the other one can free it by hitting the boss with the shoulder cannon (**X**). This works whichever player is grabbed.
+
+  ![One Predator frees the other from the level 8 boss with the shoulder cannon](media/v3.2-boss-rescue.gif)
+- **Level 8 boss leaving the screen.** The boss sometimes missed its dash, kept going off screen and never came back, so the level couldn't be finished. It now stops at the edge of the screen.
+- **Alien Queen fog.** The fog in the Alien Queen level no longer turns solid black when a player leaves.
+
+### Patch
+
+- `AvP-Coop-v3.2.ips` (inside `AvP-Coop-v3.2.zip`), applied to the original USA ROM (CRC32 `1803CF20`).
+- Patched ROM: 2 MB, CRC32 `7469C2F2`.
+- Tested on emulators (snes9x and bsnes).
+
 ## v3.1 (2026-12-17)
 
 Fixes for all the bugs found in the v3.0 pre-release playtest, tested in every level.
