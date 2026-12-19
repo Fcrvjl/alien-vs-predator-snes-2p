@@ -1,5 +1,41 @@
 # Changelog
 
+## v4.0 (2026-12-19)
+
+### Added
+
+- **Chapter select.** **START GAME** now opens the chapter menu: **CHAPTER 1** is the campaign, **CHAPTER 2: SOON** is locked for now. Use Up/Down (or Select) to switch, **Start** to play and **B** to go back. After the ending credits the game returns straight to this menu.
+- **Button names for other controllers.** The **CONFIG MODE** screen has a new **BUTTON NAMES** line (SNES / PS / XBOX) that shows the SPECIAL, JUMP and LASER buttons with the names of the button in the same position on a PlayStation or Xbox pad (for example, SNES **B** = PS **CROSS** = Xbox **A**). Only the names change: the controls stay the same.
+- **Thrown aliens fall off the cliffs (level 3).** On the snowy cliffs, an alien thrown over the edge of the platform (grab it, then attack in the other direction) screams, falls into the void and dies. Aliens knocked back by a normal combo don't fall.
+
+  ![An alien thrown over the cliff edge falls into the void](media/v4.0-cliff-throw.gif)
+
+- **Emergency lights (level 6).** The level now pulses with a slow red alarm light.
+
+  ![Level 6 with the red emergency lights](media/v4.0-emergency-lights.gif)
+
+- **Tougher level 8 boss while it holds a Predator.** Punches and kicks still connect (with their hit sound and spark), but they don't hurt or stun it while it has a Predator in its jaws. Free your partner with the shoulder cannon (**X**).
+
+  ![Punches don't stop the level 8 boss while it holds a Predator](media/v4.0-boss-armor.gif)
+
+### Changed
+
+- **Item use counter moved** to the bottom row of the HUD: Player 1 in the left corner, Player 2 in the right corner. In levels 6-8, where that row is hidden, Player 1's counter stays next to the Lives display.
+
+### Fixed
+
+- **Shoulder cannon for both players.** Both Predators can now fire the shoulder cannon at the same time; before, only one shot appeared.
+
+  ![Both Predators fire the shoulder cannon at the same time](media/v4.0-double-laser.gif)
+
+- **Alien Queen fog.** The fog no longer turns solid while a player is leaving.
+
+### Patch
+
+- `AvP-Coop-v4.0.ips` (inside `AvP-Coop-v4.0.zip`), applied to the original USA ROM (CRC32 `1803CF20`).
+- Patched ROM: 2 MB, CRC32 `62D2C710`.
+- Tested on emulators (snes9x and bsnes).
+
 ## v3.2 (2026-12-18)
 
 ### Added
