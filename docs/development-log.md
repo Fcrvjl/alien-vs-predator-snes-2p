@@ -35,4 +35,15 @@ More development updates will be documented here.
 - Player 2 keeps its own controls during the level 4 chest-burster waves.
 - Player 2 rides the level 5 elevator.
 
-Thanks to my grandma for helping playtest Player 2 in this version.
+### DEV LOG 20-12-2026
+
+## Hello!
+
+Hey everyone! I've been doing a playtest for the v4.1, but I'm not too satisfied with the results I've seen. So for the levels 6 to 8, I wanted to make the spaceship more infestated with xenomorphs, making it look like a alien hive as you progress the three levels. Well, I couldn't do it. Alien eggs appeared without colissions and looked more like decoration, so I'm still figuring out how to do it properly.
+
+## NEW THING FOR THE v5.0!
+
+I'm planning on revive the PVP mode from the japanese version, with some tweaks, didn't found a video of it, but I know is "Alien vs predator" So i thought "I have 2 yautjas, there's an alien drone and a warrior, let's expand it.
+So... I'll do the testing of the next big update. So expect some good thing.
+Peace!
+
